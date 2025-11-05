@@ -1,0 +1,32 @@
+.hover-text-dark:hover {
+  color: #000 !important; /* or use any color you like */
+}
+
+.navbar-link,
+.footer-link {
+  color: rgba(0, 0, 0, 0.662) !important;
+  text-decoration: none !important;
+  font-size: 14px;
+}
+
+.navbar-link:hover,
+.footer-link:hover, 
+.footer-bottomLink:hover {
+  color: blue !important;
+}
+
+.blue-link{
+  text-decoration: none !important;
+}
+
+.blue-link:hover{
+  color: black;
+}
+
+.footer-bottomLink{
+  color: rgba(0, 0, 0, 0.662) !important;
+  text-decoration: none !important;
+  font-size: 12px;
+  font-weight: 500;
+}
+
